@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Единая эстетичная палитра IT GIRL -->
+    <!-- Фоновый цвет для всего приложения (светло-бежевый) -->
+    <color name="bg_beige">#FEFAE0</color>
+    <color name="soft_beige">#FEFAE0</color>
+
+    <!-- Оливковые акценты (для кнопок и иконок) -->
+    <color name="olive_primary">#606C38</color>
+    <color name="olive_dark">#283618</color>
+    <color name="deep_olive">#556B2F</color>
+
+    <!-- Коричневые акценты -->
+    <color name="brown_accent">#BC6C25</color>
+    <color name="warm_brown">#8B4513</color>
+    <color name="brown_light">#DDA15E</color>
+
+    <!-- Базовые цвета -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Текст: Реально графитовый (темно-серый) -->
+    <color name="secondary_graphite">#333333</color>
+    <color name="text_hint">#9E9E9E</color>
+</resources>

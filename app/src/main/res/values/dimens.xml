@@ -1,0 +1,7 @@
+<resources>
+    <item name="spacing_small" type="dimen">8dp</item>
+    <item name="spacing_medium" type="dimen">16dp</item>
+    <item name="spacing_large" type="dimen">24dp</item>
+    <item name="spacing_huge" type="dimen">32dp</item>
+    <item name="min_touch_target" type="dimen">48dp</item>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">IT GIRL</string>
+    <string-array name="beauty_services">
+        <item>Маникюр</item>
+        <item>Стрижка</item>
+        <item>Брови</item>
+        <item>Макияж</item>
+        <item>Уход за лицом</item>
+    </string-array>
+</resources>

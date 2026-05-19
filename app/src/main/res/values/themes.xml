@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основная тема приложения IT GIRL -->
+    <style name="Theme.MyApplication" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Главные цвета бренда -->
+        <item name="colorPrimary">@color/olive_primary</item>
+        <item name="colorPrimaryVariant">@color/olive_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/brown_accent</item>
+
+        <!-- Фон окон и статус-бара -->
+        <item name="android:windowBackground">@color/bg_beige</item>
+        <item name="android:statusBarColor">@color/olive_dark</item>
+
+        <!-- Глобальные стили для компонентов -->
+        <item name="materialButtonStyle">@style/Widget.ITGirl.Button</item>
+        <item name="textInputStyle">@style/Widget.ITGirl.TextInputLayout</item>
+    </style>
+
+    <!-- Единый стиль кнопок -->
+    <style name="Widget.ITGirl.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_height">56dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/olive_primary</item>
+    </style>
+
+    <!-- Единый стиль полей ввода -->
+    <style name="Widget.ITGirl.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/olive_primary</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="hintTextColor">@color/olive_primary</item>
+    </style>
+
+    <!-- Заголовки -->
+    <style name="TextHeader">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/secondary_graphite</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+</resources>
